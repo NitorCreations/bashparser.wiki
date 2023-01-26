@@ -45,3 +45,23 @@ public class App {
 	}
 }
 ```
+
+#### Output
+```
+Helloworld
+App.main(...).new TreeVisitorAction() {...}.pre() LIST
+App.main(...).new TreeVisitorAction() {...}.pre() COMMAND
+App.main(...).new TreeVisitorAction() {...}.pre() STRING
+App.main(...).new TreeVisitorAction() {...}.pre() cd
+App.main(...).new TreeVisitorAction() {...}.post() cd
+App.main(...).new TreeVisitorAction() {...}.post() STRING
+App.main(...).new TreeVisitorAction() {...}.pre() STRING
+App.main(...).new TreeVisitorAction() {...}.pre() /
+App.main(...).new TreeVisitorAction() {...}.post() /
+App.main(...).new TreeVisitorAction() {...}.pre() tmp
+App.main(...).new TreeVisitorAction() {...}.post() tmp
+App.main(...).new TreeVisitorAction() {...}.post() STRING
+App.main(...).new TreeVisitorAction() {...}.post() COMMAND
+App.main(...).new TreeVisitorAction() {...}.post() LIST
+
+```
